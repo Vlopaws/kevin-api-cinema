@@ -1,4 +1,5 @@
 const express = require('express')
+const { randomInt } = require('crypto')
 
 const app = express()
 
@@ -50,6 +51,23 @@ app.get('/api/films', (req, res) => {
     res.json(resultat)
 })
 
+app.get('/api/films/nombre', (req,res) => {
+    res.json({ total: films.length })
+})
+
+app.get('/api/films/aleatoire', (req, res) => {
+    const index = randomInt(films.length)
+
+    res.json(films[index])
+})
+
+app.get('/api/films/plus-long', (req,res) => {
+    const film = films.reduce((max, f) => {
+        return f.duree > max.duree ? f : max
+    })
+
+    res.json(film)
+})
 
 app.get('/api/films/:id', (req,res) => {
     const id = Number(req.params.id)
