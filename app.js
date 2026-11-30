@@ -27,8 +27,27 @@ app.get('/', (req, res) => {
     res.send('Bienvenue au arrivant déchû..')
 })
 
-app.get('/api/films', (req,res) => {
-    res.json(films)
+app.get('/api/films', (req, res) => {
+    const genre = req.query.genre
+    const annee = req.query.annee
+
+    if (annee && isNaN(annee)) {
+        return res.status(400).json({
+            message: "L'année doit être un nombre"
+        })
+    }
+
+    let resultat = films
+
+    if (genre) {
+        resultat = resultat.filter(f => f.genre === genre)
+    }
+
+    if (annee) {
+        resultat = resultat.filter(f => f.annee === Number(annee))
+    }
+
+    res.json(resultat)
 })
 
 
@@ -46,6 +65,8 @@ app.get('/api/films/:id', (req,res) => {
     res.json(film)
 
 })
+
+
 
 
 // demarre le serveur
