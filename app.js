@@ -32,6 +32,22 @@ app.get('/api/films', (req,res) => {
 })
 
 
+app.get('/api/films/:id', (req,res) => {
+    const id = Number(req.params.id)
+
+    if (Number.isNaN(id)) {
+        return res.status(400).json({message: "L'identifiant doit être un nombre."})
+    }
+    const film = films.find(f => f.id === id)
+
+    if(!film) {
+        return res.status(404).json({message: 'Films introuvable'})
+    }
+    res.json(film)
+
+})
+
+
 // demarre le serveur
 app.listen(port,() => {
     console.log(`Serveur démarré sur http://localhost:${port}`)

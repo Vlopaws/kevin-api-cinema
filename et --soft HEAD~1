@@ -1,0 +1,23 @@
+[33mcommit 22e09c88a9f9142750052bfe5ff25786dbb9de5a[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmain[m[33m)[m
+Author: Kevin Leger <effort83700@gmail.com>
+Date:   Mon Nov 30 09:21:27 2026 +0100
+
+    v2 - Détail d'un film
+
+[33mcommit 7d6b5ebfe19e94c3eef29dab645776145f2e59b6[m
+Author: Kevin Leger <effort83700@gmail.com>
+Date:   Mon Nov 30 09:02:55 2026 +0100
+
+    v1 - Liste des films
+
+[33mcommit 1d0d9e1d5ac2bb6609faad458aa3a9074bff14d0[m[33m ([m[1;31morigin/main[m[33m, [m[1;31morigin/HEAD[m[33m)[m
+Author: Kevin Leger <effort83700@gmail.com>
+Date:   Mon Nov 30 08:52:44 2026 +0100
+
+    mise en place du projet, création du gitignore
+
+[33mcommit aa33d133b231fc0041193605375495cb995f758a[m
+Author: Vlopaws <effort83700@gmail.com>
+Date:   Mon Nov 30 08:18:02 2026 +0100
+
+    Initial commit
